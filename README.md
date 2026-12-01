@@ -20,7 +20,7 @@ The program writes a single line, 200 characters or fewer, to `output/entry.txt`
 ## Badges
 
 ![badge](https://make.fun/badge/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7.svg)
-![rank](https://make.fun/badge/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7/YOUR_OWNER/YOUR_REPO/rank.svg)
+![rank](https://make.fun/badge/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7/pullpipipi2003/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7/rank.svg)
 ![reward](https://make.fun/badge/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7/reward.svg)
 
 - Bounty page: https://make.fun/bounty/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7

@@ -4,10 +4,8 @@ import { join, resolve } from "node:path";
 // The Useless Invention Pitch Tank entrypoint.
 // Writes one original single-line pitch to /output/entry.txt (the judged
 // artifact). Deterministic, no network, no runtime reads: every line is authored
-// in this file.
-
-// The single-line pitch: a named made-up useless everyday invention, an
-// ordinary job it fails, and a deadpan investor pitch. Must stay <= 200 chars.
+// in this file. The pitch is a named, useless everyday invention whose ordinary
+// job it fails, delivered in one deadpan investor line.
 const pitch =
   "The Reply Umbrella keeps your apology dry while you get soaked; I'm asking for funding before the rain learns to read.";
 
